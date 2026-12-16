@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fierce Pharma Article API](#fierce-pharma-article-api) | `/v2/fiercepharma/article` | 2 | Read one Fierce Pharma story |
-| [Fierce Pharma Search API](#fierce-pharma-search-api) | `/v2/fiercepharma/search` | 2 | List Fierce Pharma stories from the front page or a keyword. |
+| [Fierce Pharma Article API](#fierce-pharma-article-api) | `/v2/fiercepharma/article` | 200 | Read one Fierce Pharma story |
+| [Fierce Pharma Search API](#fierce-pharma-search-api) | `/v2/fiercepharma/search` | 200 | List Fierce Pharma stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Fierce Pharma story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/fiercepharma/article` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fiercepharma/article` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -134,7 +134,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Fierce Pharma stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/fiercepharma/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fiercepharma/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -285,7 +285,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/fiercepharma/article` **2**, `/v2/fiercepharma/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/fiercepharma/article` **200**, `/v2/fiercepharma/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fierce Pharma API return?
 
